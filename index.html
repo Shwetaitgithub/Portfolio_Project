@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shweta Bhor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            background-color: white;
+            border-radius: 15px;
+            text-decoration: none;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-around;
+            margin: 2rem auto;
+        }
+
+        #name {
+            font-size: 1.5rem;
+        }
+
+        .nav-options ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .profile-img img {
+            height: 200px;
+            width: 200px;
+            border-radius: 100px;
+        }
+
+        .buttons button {
+            padding: 0.7rem;
+            border-radius: 24px;
+        }
+
+        #contact-info {
+            background-color: black;
+            color: white;
+        }
+
+        .social-media-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.7rem;
+        }
+
+        .linkedin {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.7rem;
+            border-radius: 2rem;
+
+        }
+
+        .description {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        #hero-section {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 5rem;
+        }
+
+        .about-me-heading,
+        .skills-heading,
+        .projects-heading,
+        .contact-me-heading {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            margin-top: 135px;
+        }
+
+        .about-me {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3rem;
+            margin: 2rem 6rem;
+        }
+
+        .about-me-left img {
+            width: 18rem;
+            width: 18rem;
+            border-radius: 0px;
+        }
+
+
+        .about-me-right {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .exp-edu-section {
+            display: flex;
+            gap: 7.5rem;
+        }
+
+        .experience,
+        .education {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 25rem;
+            height: 11rem;
+            border: 1px solid black;
+            border-radius: 33px;
+            gap: 0.5rem;
+            padding: 2rem 4rem;
+        }
+
+        .social-media-icons img {
+            width: 2rem;
+            height: 2rem;
+            border-radius: 200px;
+        }
+
+        .mySkill {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            margin: auto;
+        }
+
+
+
+        .skills {
+            display: flex;
+            width: 33%;
+            height: 33%;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .skill-cell {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+
+        .experiences {
+            width: 33%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .experience-cell {
+            display: flex;
+            align-items: flex-start;
+            gap: 3rem;
+        }
+
+        .skills-and-experiences {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .about-me-heading,
+        .skills-heading,
+        .projects-heading,
+        .contact-me-heading {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            margin: 7rem 2rem auto;
+        }
+
+        .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+            margin-left: 7%;
+        }
+
+        .project {
+            border: 2px solid black;
+            border-radius: 24px;
+            width: 22rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .project img {
+            width: 80%;
+            height: 80%;
+            border-radius: 24px;
+        }
+
+        .project-buttons {
+            display: flex;
+            gap: 2rem;
+
+        }
+
+        .contact-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .project-buttons button {
+            border-radius: 16px;
+            width: 6rem;
+            height: 2rem;
+            font-weight: 600;
+            background-color: whitesmoke;
+            cursor: pointer;
+        }
+
+        .contact-me {
+            border: 2px solid black;
+            border-radius: 21px;
+            width: 432px;
+            height: 67px;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            gap: 4rem;
+            padding: 1rem;
+            margin-bottom: 6rem;
+            margin-top: 2rem;
+        }
+
+        .contact-me .email,
+        .contact-me .linkedin {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <div id="name">Shweta Bhor</div>
+        <nav class="nav-options">
+            <ul>
+                <li id="about-link">About</li>
+                <li id="skills-link">Skills</li>
+                <li id="experience-link">Experience</li>
+                <li id="projects-link">Projects</li>
+                <li id="contact-link">Contact</li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <div id="hero-section">
+        <div class="profile-img"><img src="shweta.png" alt="Shweta Bhor Profile Picture"></div>
+        <div class="description">
+            <p>Hello I'm</p>
+            <h1>Shweta Bhor</h1>
+            <h2>B.Tech.Electronics and Computer Engineering</h2>
+            <h3>Sanjivani College Of Engineering, Kopargaon</h3>
+            <div class="buttons">
+                <button id="download-btn" type="submit" onclick="window.open('myresume.pdf')">Download
+                    CV</button>
+                     <a href="#contact-me-heading">
+                <button id="contact-info">Contact Info</button>
+                 </a>
+            </div>
+            <div class="social-media-icons">
+                <a href="https://www.linkedin.com/in/shweta-bhor-320614294/" target="_blank">
+                    <img src="linkedin.svg" alt="LinkedIn">
+                </a>
+                <a href="https://github.com/Shwetaitgithub" target="_blank">
+                    <svg height="32" viewBox="0 0 24 24" width="32" fill="black" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 1C5.923 1 1 5.923 1 12c0 4.867 3.149 8.979 7.521 10.436.55.096.756-.233.756-.522 0-.262-.013-1.128-.013-2.049-2.764.509-3.479-.674-3.699-1.292-.124-.317-.66-1.293-1.127-1.554-.385-.207-.936-.715-.014-.729.866-.014 1.485.797 1.691 1.128.99 1.663 2.571 1.196 3.204.907.096-.715.385-1.196.701-1.471-2.448-.275-5.005-1.224-5.005-5.432 0-1.196.426-2.186 1.128-2.956-.111-.275-.496-1.402.11-2.915 0 0 .921-.288 3.024 1.128a10.193 10.193 0 0 1 2.75-.371c.936 0 1.871.123 2.75.371 2.104-1.43 3.025-1.128 3.025-1.128.605 1.513.221 2.64.111 2.915.701.77 1.127 1.747 1.127 2.956 0 4.222-2.571 5.157-5.019 5.432.399.344.743 1.004.743 2.035 0 1.471-.014 2.654-.014 3.025 0 .289.206.632.756.522C19.851 20.979 23 16.854 23 12c0-6.077-4.922-11-11-11Z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Me -->
+    <div class="about-me-heading" id="about-me-heading">
+        <p>Get to know more</p>
+        <h1>About Me</h1>
+    </div>
+
+    <div class="about-me">
+        <div class="about-me-left">
+            <img src="shweta.png" alt="About Me Picture">
+        </div>
+        <div class="about-me-right">
+            <div class="exp-edu-section">
+                <div class="experience">
+                    <img src="experience.png" alt="Experience icon" height="25px" width="25px">
+                    <h4>Experience</h4>
+                    <p>Intern In Sumago Infotech Pvt Ltd Nashik</p>
+                    <p>Web Development</p>
+                </div>
+                <div class="education">
+                    <img src="education.png" alt="Education icon" height="25px" width="25px">
+                    <h4>Education</h4>
+                    <p>Diploma Computer Engineering</p>
+                    <p>B.Tech Electronics and Computer Engineering</p>
+                </div>
+            </div>
+            <div class="summary">
+                My goal is to contribute to impactful tech projects, continuously grow my skills, and work in a
+                collaborative environment where innovation is encouraged. I believe in lifelong learning.
+                I aspire to be part of a forward-thinking organization where
+                <p> I can apply my technical knowledge,
+                    creativity, and enthusiasm that improve lives and create meaningful user
+                    experiences.</p>
+            </div>
+        </div>
+    </div>
+    <div class="skills-heading" id="skills-heading">
+        <p>Explore my</p>
+        <h1>Skills</h1>
+    </div>
+
+    <div class="skills-and-experiences">
+        <div class="skills">
+            <div class="skill-cell">
+                <img src="python.jpg" alt=" " height="80px">
+                <p>Python</p>
+            </div>
+            <div class="skill-cell">
+                <img src="html.png" alt="" height="80px">
+                <p>HTML</p>
+            </div>
+            <div class="skill-cell">
+                <img src="css.png" alt="" height="80px">
+                <p>CSS</p>
+            </div>
+            <div class="skill-cell">
+                <img src="javascript.png" alt="" height="80px">
+                <p>JavaScript</p>
+            </div>
+            <div class="skill-cell">
+                <img src="angular.png" alt="" height="80px">
+                <p>Angular Js</p>
+            </div>
+            <div class="skill-cell">
+                <img src="flask.png" alt="" height="80px">
+                <p>Flask</p>
+            </div>
+            <div class="skill-cell">
+                <img src="C.jpg" alt="" height="80px">
+                <p>C</p>
+            </div>
+            <div class="skill-cell">
+                <img src="cpp.png" alt="" height="80px">
+                <p>C++</p>
+            </div>
+        </div>
+
+        <div class="experiences">
+            <div class="experience-cell">
+                <h3>2022</h3>
+                <div>
+                    <h3>Senior Product Manager</h3>
+                    <p>Amazon</p>
+                </div>
+            </div>
+            <div class="experience-cell">
+                <h3>2022</h3>
+                <div>
+                    <h3>Senior Product Manager</h3>
+                    <p>Amazon</p>
+                </div>
+            </div>
+            <div class="experience-cell">
+                <h3>2022</h3>
+                <div>
+                    <h3>Senior Product Manager</h3>
+                    <p>Amazon</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="projects-heading" id="projects-heading">
+        <p>Browse my Recent</p>
+        <h1>Projects</h1>
+    </div>
+    <div class="projects" id="projects">
+        <div class="project">
+            <img src="play.png" alt="tic tac toe">
+            <h2>Brain Play Game</h2>
+            <h3>Tools used:</h3>
+            <p>Python</p>
+            <div class="project-buttons">
+                <a href="https://github.com/Shwetaitgithub/Python_Game_Project"
+                    target="_blank"><button>GitHub</button></a>
+                <a href="https://github.com/Shwetaitgithub/Python_Game_Project" target="_blank"><button>Live
+                        Demo</button></a>
+            </div>
+        </div>
+        <div class="project">
+            <img src="https://media.istockphoto.com/id/1337837834/photo/internet-security-concept-user-access-login-and-password-on-computer.jpg?s=612x612&w=0&k=20&c=i3VoS04kybZm_4wF65DbajxknMRzipO0yeRVypV-99I="
+                alt="Dice Game">
+            <h2>Graphics Password Authentication</h2>
+            <h3>Tools used:</h3>
+            <p>JavaFx, Awt ,Mysql </p>
+            <div class="project-buttons">
+                <a href="https://github.com/Shwetaitgithub/Graphical-password-_Authantication-_System-"
+                    target="_blank"><button>GitHub</button></a>
+                <a href="https://github.com/Shwetaitgithub/Graphical-password-_Authantication-_System-"
+                    target="_blank"><button>Live Demo</button></a>
+            </div>
+        </div>
+        <div class="project">
+            <img src="project-2.png" alt="project 2" height="200px">
+            <h2>Brand Page</h2>
+            <h3>Tools used:</h3>
+            <p>CSS, ReactJS</p>
+            <div class="project-buttons">
+                <a href="https://github.com/Shwetaitgithub/Graphical-password-_Authantication-_System-"
+                    target="_blank"><button>GitHub</button></a>
+                <a><button>Live Demo</button></a>
+            </div>
+        </div>
+        <div class="project">
+            <img src="bmi.jpg" alt="bmi image">
+            <h2>BMI Calculator</h2>
+            <h3>Tools used:</h3>
+            <p>HTML, CSS, JavaScript</p>
+            <div class="project-buttons">
+                <a href="https://github.com/Shwetaitgithub/Python_Game_Project/"
+                    target="_blank"><button>GitHub</button></a>
+                <a href="https://github.com/Shwetaitgithub/Python_Game_Project/" target="_blank"><button>Live
+                        Demo</button></a>
+            </div>
+        </div>
+        <div class="project">
+            <img src="stop-watch.jpg" alt="stop watch">
+            <h2>Stop Watch</h2>
+            <h3>Tools used:</h3>
+            <p>HTML, CSS, JavaScript</p>
+            <div class="project-buttons">
+                <a href="https://github.com/Shwetaitgithub/Python_Game_Project/"
+                    target="_blank"><button>GitHub</button></a>
+                <a href="https://github.com/Shwetaitgithub/Python_Game_Project/" target="_blank"><button>Live
+                        Demo</button></a>
+            </div>
+        </div>
+        <div class="project">
+            <img src="age-calculator.png" alt="age calculator">
+            <h2>Age Calculator</h2>
+            <h3>Tools used:</h3>
+            <p>HTML, CSS, JavaScript</p>
+            <div class="project-buttons">
+                <a href="https://github.com/Shwetaitgithub/Python_Game_Project/"
+                    target="_blank"><button>GitHub</button></a>
+                <a href="https://github.com/Shwetaitgithub/Python_Game_Project/" target="_blank"><button>Live
+                        Demo</button></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-me-heading" id="contact-me-heading">
+        <p>Get in Touch</p>
+        <h1>Contact Me</h1>
+    </div>
+
+    <div class="contact-section">
+        <div class="contact-me">
+            <div class="email">
+                <img src="email.png" alt="email-icon" height="30px">
+                <p>bhorshweta21@gmail.com</p>
+            </div>
+            <div class="linkedin">
+                <a href="https://www.linkedin.com/in/shweta-bhor-320614294/" target="_blank">
+                    <img src="linkedin.svg" alt="linkedin-icon" height="30px"></a>
+                <a href="https://www.linkedin.com/in/shweta-bhor-320614294/" target="_blank">
+                    <p>LinkedIn</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
